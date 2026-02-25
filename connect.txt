@@ -1,0 +1,28 @@
+<?php
+$host = 'sql202.infinityfree.com'; // e.g., sqlXXX.infinityfree.com
+$user = 'if0_38938406';
+$pass = '';
+$dbname = 'if0_38938406_codelearn';
+
+$conn = new mysqli($host, $user, $pass, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>
+
+
+<?php
+$host = 'localhost'; // e.g., sqlXXX.infinityfree.com
+$user = 'root';
+$pass = '';
+$dbname = 'codelearn';
+$port = 3307;
+
+
+$conn = new mysqli($host, $user, $pass, $dbname, $port);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>
