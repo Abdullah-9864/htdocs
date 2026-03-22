@@ -1,8 +1,8 @@
 <?php
-$host = 'localhost'; // e.g., sqlXXX.infinityfree.com
-$user = 'root';
-$pass = '';
-$dbname = 'torkk';
+$host = 'ftpupload.net'; // e.g., sqlXXX.infinityfree.com
+$user = 'if0_38938406';
+$pass = 'Ab5599ab';
+$dbname = 'if0_38938406_torkk';
 $port = 3307;
 
 

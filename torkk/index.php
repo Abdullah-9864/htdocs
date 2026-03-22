@@ -24,6 +24,7 @@ Every curve, every stitch, and every roar reflects exclusivity, dominance, and r
 <meta name="description" content="The leading cars purchase and selling site on the internet">
 <title>Torkk</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<link rel="icon" href="favicon.png" type="image/png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 html, body { height: 100%; }
@@ -37,7 +38,7 @@ body { font-family: 'Open Sans', sans-serif; display: flex; flex-direction: colu
 .btn:active { transform: scale(0.95); }
 .nav-btn { display: flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9999px; background: rgba(255,255,255,0.18); color: white; font-weight: 600; transition: all 0.25s ease; }
 .nav-btn:hover { background: white; color: #b91c1c; transform: translateY(-2px); }
-/* Sticky footer fix */
+
 main { flex: 1; }
 </style>
 </head>
@@ -55,7 +56,6 @@ main { flex: 1; }
         <a href="reviews.php" class="nav-btn">Reviews</a>
     </nav>
 
-    <!-- SESSION-AWARE LOGIN/LOGOUT -->
     <?php if (isset($_SESSION['user_id'])): ?>
         <a href="logout.php"
            class="btn bg-cyan-400 text-white px-5 py-2 rounded-full hover:bg-gray-800 transition-all duration-300 w-full sm:w-auto text-center flex items-center justify-center gap-2">
