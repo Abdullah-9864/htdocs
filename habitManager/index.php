@@ -10,7 +10,12 @@
     <?php
     $x=5;
     $y=10;
-    echo $x + $y;
+    echo "this is the php session<br>";
+    echo $x + $y."<br>";
+    echo "paragraph<br>";
+    var_dump($y)."<br>";
+    var_dump(NULL)."<br>";
+    var_dump($x)."<br>";
     ?>
 
 
