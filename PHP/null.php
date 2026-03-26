@@ -5,8 +5,11 @@ echo"<pre>";
 var_dump($variable);
 echo"</pre>";
 $x="Dollar";
+echo strlen($x)."<br>";
+echo str_contains($x,"r")."<br>";
+echo strpos($x,"r")."<br>";
 
 echo "Hello ".$x."<br>";
-echo "Hello $x\n";
-echo "Hello $x\n";
+echo "\tHello $x\n";
+
 ?>
