@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+    <h1>Login Page</h1>
+
+    <% if(error) { %>
+        <p style="color:red;"><%= error %></p>
+    <% } %>
+
+    <form method="POST" action="/login" onsubmit="return validate()">
+        <label>Username:</label>
+        <input type="text" id="username" name="username"><br><br>
+        <label>Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+        <button type="submit">Login</button>
+    </form>
+
+    <script>
+        function validate() {
+            let username = document.getElementById('username').value;
+            let password = document.getElementById('password').value;
+
+            if(username == '' || password == '') {
+                alert('Please fill all fields!');
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+</body>
+</html>
